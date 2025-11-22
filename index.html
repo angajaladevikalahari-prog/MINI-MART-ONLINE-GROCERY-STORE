@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiniMart | Simple Store</title>
+<link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <header>
+    <h1>🛒 MiniMart</h1>
+    <div id="cart-btn">Cart (<span id="cart-count">0</span>)</div>
+  </header>
+
+  <main>
+    <section class="products">
+      <div class="product" data-name="Apple" data-price="2">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.A1JjNu8jIRxaTJHbD_EtFwHaIJ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Apple"  height="200px" width="80px"/>
+        <h3>Apple(KG)</h3>
+        <p> &#8377;150</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product" data-name="Milk" data-price="3">
+        <img src="https://5.imimg.com/data5/SELLER/Default/2021/6/ZY/WB/IU/10100178/pasteurized-market-milk-1000x1000.jpg" alt="Milk" height="100px" width="50px" />
+        <h3>Milk</h3>
+        <p>&#8377;10 each</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product" data-name="Bread" data-price="2.5">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.kg1-oPCN1e-1fM-jTJy3bwHaC3?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Bread" height="100px" width="100px" />
+        <h3>Bread</h3>
+        <p>&#8377;25</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+      
+      <div class="product" data-name="Eggs" data-price="4">
+        <img src="https://thumbs.dreamstime.com/z/white-eggs-tray-sold-local-farm-market-farmers-126681698.jpg"  alt="Eggs" height="100px" width="100px"/>
+        <h3>Eggs (Dozen)</h3>
+        <p>&#8377;72</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product" data-name="cucumber" data-price="5">
+       <img src="https://th.bing.com/th/id/OIP.qbRVMJDspnzsOYtIPMi-cwHaD4?w=389&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" 
+       alt="cucumber" height="100px" width="100px"/>
+       <h3>cucumber</h3>
+       <p>&#8377;40</p>
+      <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product" data-name="dates" data-price="3.5">
+        <img src="https://th.bing.com/th/id/OIP.KXClbmNvpFLVLQBd7MfmmgHaE7?w=272&h=181&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt=" dates" height="100px" width="100px"/>
+        <h3>Dates</h3>
+        <p>&#8377;150</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+      <div class="product" data-name="honey" data-price="4.5">
+        <img src="https://media.istockphoto.com/id/2161304146/photo/natural-organic-honey-in-glass-jar-honey-dipper-and-honeycombs-are-near-natural-food.jpg?s=612x612&w=0&k=20&c=vi4aU-IGUe48bvlCEZByn1v0MGW_3Mh3Nk_Rl8N3f-c=" alt=" honey" height="100px" width="100px"/>
+        <h3>Honey</h3>
+        <p>&#8377;60</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+      <div class="product" data-name="Badam" data-price="250">
+        <img src="https://img500.exportersindia.com/product_images/bc-500/2022/9/5244036/whole-almond-nuts-1664441081-6563098.jpeg" alt=" Badam" height="100px" width="100px"/>
+        <h3>Badam</h3>
+        <p>&#8377;200</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+      <div class="product" data-name="Corn flour " data-price="3.5">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTMS5pEIH0yGlwl3Din9oOndd0mGRCkcMZ0MOkONF3A3fMOYV00TJhTLvirt9bj0QBvVKMDaOuOl2YPYVZWX7WkyYKjoae7sKeUr5k3z_968PH7HUysuoM9" alt=" Corn Flour" height="100px" width="100px"/>
+        <h3>Corn flour</h3>
+        <p>&#8377;40</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+    </section>
+
+    <section id="cart-section" class="hidden">
+      <h2>Your Cart</h2>
+      <ul id="cart-list"></ul>
+      <h3>Total: $<span id="cart-total">0</span></h3>
+      <button id="checkout-btn">Checkout</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025  Lahari MiniMart</p>
+  </footer>
+
+  <script src="./index.js"></script>
+</body>
+</html>
+
